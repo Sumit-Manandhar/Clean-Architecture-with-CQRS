@@ -1,0 +1,8 @@
+{
+  "Jwt": {
+    "Key": "YOUR_SUPER_SECRET_KEY_MIN_32_CHARS",
+    "Issuer": "MyApp",
+    "Audience": "MyAppUsers",
+    "ExpiresInMinutes": 60
+  }
+}

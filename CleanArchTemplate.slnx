@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="CleanArchTemplate/CleanArchTemplate.API.csproj" />
+  <Project Path="Template.Application/Template.Application.csproj" />
+  <Project Path="Template.Domain/Template.Domain.csproj" />
+  <Project Path="Template.Infrastructure/Template.Infrastructure.csproj" />
+  <Project Path="Template.Shared/Template.Shared.csproj" />
+</Solution>
